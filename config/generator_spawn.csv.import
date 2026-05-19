@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://b5ml0i52pnoje"
+
+[deps]
+
+files=["res://config/generator_spawn.card.translation", "res://config/generator_spawn.card.translation", "res://config/generator_spawn.weight.translation", "res://config/generator_spawn.min.translation", "res://config/generator_spawn.max.translation"]
+
+source_file="res://config/generator_spawn.csv"
+dest_files=["res://config/generator_spawn.card.translation", "res://config/generator_spawn.card.translation", "res://config/generator_spawn.weight.translation", "res://config/generator_spawn.min.translation", "res://config/generator_spawn.max.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(godot --headless --quit)",
+      "Bash(where godot *)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Program Files \\(x86\\)/**)",
+      "Read(//c/Users/wenqi/**)",
+      "Bash(\"/mnt/c/Users/wenqi/Downloads/Godot_v4.6.2-stable_win64.exe/Godot_v4.6.2-stable_win64_console.exe\" --headless --quit --path \"/mnt/c/Users/wenqi/GodotGames/wuxia-fusion-demo\")",
+      "Bash(\"/c/Users/wenqi/Downloads/Godot_v4.6.2-stable_win64.exe/Godot_v4.6.2-stable_win64_console.exe\" --headless --quit --path \"C:/Users/wenqi/GodotGames/wuxia-fusion-demo\")",
+      "Bash(\"/c/Users/wenqi/Downloads/Godot_v4.6.2-stable_win64.exe/Godot_v4.6.2-stable_win64_console.exe\" --headless --check-only --path \"C:/Users/wenqi/GodotGames/wuxia-fusion-demo\")",
+      "Bash(\"/c/Users/wenqi/Downloads/Godot_v4.6.2-stable_win64.exe/Godot_v4.6.2-stable_win64_console.exe\" --headless --quit --path \"C:/Users/wenqi/GodotGames/wuxia-fusion-demo\" --script \"res://scripts/combat/battle_player.gd\")",
+      "Bash(echo \"uid://bb01c0deb001\")",
+      "Bash(echo \"uid://bb02c0deb002\")",
+      "Bash(echo \"uid://bb03c0deb003\")",
+      "Bash(echo \"uid://bb04c0deb004\")",
+      "Bash(echo \"uid://bb05c0deb005\")",
+      "Bash(echo \"uid://bb10c0deb010\")",
+      "Bash(echo \"uid://bb11c0deb011\")",
+      "Bash(echo \"uid://bb12c0deb012\")",
+      "Bash(echo \"uid://bb13c0deb013\")",
+      "Bash(/c/Users/wenqi/Downloads/Godot_v4.6.2-stable_win64.exe/Godot_v4.6.2-stable_win64_console.exe *)",
+      "Bash(echo \"uid://bb15c0deb015\")",
+      "Bash(echo \"uid://bb16c0deb016\")",
+      "Bash(echo \"uid://bb17c0deb017\")"
+    ]
+  }
+}

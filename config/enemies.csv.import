@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bxkqy25c34go4"
+
+[deps]
+
+files=["res://config/enemies.display.translation", "res://config/enemies.description.translation", "res://config/enemies.base.translation", "res://config/enemies.base.translation", "res://config/enemies.base.translation", "res://config/enemies.attack.translation", "res://config/enemies.is.translation", "res://config/enemies.size.translation", "res://config/enemies.icon.translation"]
+
+source_file="res://config/enemies.csv"
+dest_files=["res://config/enemies.display.translation", "res://config/enemies.description.translation", "res://config/enemies.base.translation", "res://config/enemies.base.translation", "res://config/enemies.base.translation", "res://config/enemies.attack.translation", "res://config/enemies.is.translation", "res://config/enemies.size.translation", "res://config/enemies.icon.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

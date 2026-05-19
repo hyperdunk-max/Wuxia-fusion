@@ -1,0 +1,7 @@
+dungeon_id,wave_index,wave_name,enemies_json,choice_count,boss_wave
+test_cave_01,0,第1波,"[{""enemy_id"":""fire_imp"",""count"":1,""level_mod"":1.0}]",1,false
+test_cave_01,1,第2波,"[{""enemy_id"":""shadow_wolf"",""count"":1,""level_mod"":1.1}]",1,false
+test_cave_01,2,第3波,"[{""enemy_id"":""fire_imp"",""count"":2,""level_mod"":1.2}]",1,false
+test_cave_01,3,第4波,"[{""enemy_id"":""shadow_wolf"",""count"":2,""level_mod"":1.2}]",1,false
+test_cave_01,4,第5波,"[{""enemy_id"":""fire_imp"",""count"":2,""level_mod"":1.3}]",1,false
+test_cave_01,5,秘境之主,"[{""enemy_id"":""flame_serpent"",""count"":1,""level_mod"":1.5}]",0,true

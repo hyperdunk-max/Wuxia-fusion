@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dfov6r1cr18r8"
+
+[deps]
+
+files=["res://config/dungeons.display.translation", "res://config/dungeons.chapter.translation", "res://config/dungeons.realm.translation", "res://config/dungeons.stamina.translation", "res://config/dungeons.choice.translation", "res://config/dungeons.reward.translation", "res://config/dungeons.reward.translation", "res://config/dungeons.description.translation"]
+
+source_file="res://config/dungeons.csv"
+dest_files=["res://config/dungeons.display.translation", "res://config/dungeons.chapter.translation", "res://config/dungeons.realm.translation", "res://config/dungeons.stamina.translation", "res://config/dungeons.choice.translation", "res://config/dungeons.reward.translation", "res://config/dungeons.reward.translation", "res://config/dungeons.description.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

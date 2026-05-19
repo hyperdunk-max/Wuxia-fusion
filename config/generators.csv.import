@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://byyp7h7q1otga"
+
+[deps]
+
+files=["res://config/generators.display.translation", "res://config/generators.description.translation", "res://config/generators.system.translation", "res://config/generators.uses.translation", "res://config/generators.cooldown.translation", "res://config/generators.unlock.translation"]
+
+source_file="res://config/generators.csv"
+dest_files=["res://config/generators.display.translation", "res://config/generators.description.translation", "res://config/generators.system.translation", "res://config/generators.uses.translation", "res://config/generators.cooldown.translation", "res://config/generators.unlock.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

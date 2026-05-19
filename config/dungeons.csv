@@ -1,0 +1,2 @@
+id,display_name,chapter,realm_required,stamina_cost,choice_pool_id,reward_spirit_stones,reward_cultivation,description
+test_cave_01,火脉洞窟,1,0,5,tutorial,50,30,新手的试炼之地

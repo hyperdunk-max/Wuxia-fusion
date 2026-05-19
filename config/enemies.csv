@@ -1,0 +1,4 @@
+id,display_name,description,base_hp,base_attack,base_defense,attack_cooldown,is_boss,size_multiplier,icon_color
+fire_imp,火精,低阶火焰精灵,30,5,2,2.5,false,1.0,#FF6644
+shadow_wolf,影狼,暗影中潜行的妖狼,45,8,3,2.0,false,1.0,#666666
+flame_serpent,赤焰蟒,火脉洞窟之主,200,20,10,3.0,true,1.8,#CC2200

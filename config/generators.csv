@@ -1,0 +1,3 @@
+id,display_name,description,system,uses_before_cooldown,cooldown_seconds,unlock_realm
+spirit_spring,灵脉泉眼,五行灵气汇聚之地，产出基础功法,0,6,30,0
+sword_monument,剑碑,远古剑修遗留的传承石碑,1,4,60,1

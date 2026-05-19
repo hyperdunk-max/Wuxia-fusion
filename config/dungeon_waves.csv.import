@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cjmx2x6mtjsbb"
+
+[deps]
+
+files=["res://config/dungeon_waves.wave.translation", "res://config/dungeon_waves.wave.translation", "res://config/dungeon_waves.enemies.translation", "res://config/dungeon_waves.choice.translation", "res://config/dungeon_waves.boss.translation"]
+
+source_file="res://config/dungeon_waves.csv"
+dest_files=["res://config/dungeon_waves.wave.translation", "res://config/dungeon_waves.wave.translation", "res://config/dungeon_waves.enemies.translation", "res://config/dungeon_waves.choice.translation", "res://config/dungeon_waves.boss.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

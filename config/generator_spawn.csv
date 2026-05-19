@@ -1,0 +1,12 @@
+generator_id,card_id,card_type,weight,min_level,max_level
+spirit_spring,fire_basic,0,0.20,1,2
+spirit_spring,water_basic,0,0.20,1,2
+spirit_spring,wood_basic,0,0.20,1,2
+spirit_spring,metal_basic,0,0.20,1,2
+spirit_spring,earth_basic,0,0.15,1,1
+spirit_spring,flame_burst,0,0.05,1,1
+sword_monument,ice_shard,0,0.25,1,2
+sword_monument,gold_slash,0,0.25,1,2
+sword_monument,steel_storm,0,0.20,1,2
+sword_monument,metal_basic,0,0.20,1,2
+sword_monument,blizzard,0,0.10,1,1

@@ -1,0 +1,49 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="WuxiaFusionDemo"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+run/main_scene="res://main_scene.tscn"
+
+[autoload]
+
+EventBus="*res://scripts/autoload/event_bus.gd"
+DataManager="*res://scripts/autoload/data_manager.gd"
+GameManager="*res://scripts/autoload/game_manager.gd"
+SaveManager="*res://scripts/autoload/save_manager.gd"
+RealmSystem="*res://scripts/progression/realm_system.gd"
+FusionSystem="*res://scripts/progression/fusion_system.gd"
+SectManager="*res://scripts/sect/sect_manager.gd"
+BattleManager="*res://scripts/autoload/battle_manager.gd"
+UIManager="*res://scripts/autoload/ui_manager.gd"
+_mcp_game_helper="*res://addons/godot_ai/runtime/game_helper.gd"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/godot_ai/plugin.cfg")
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[display]
+
+window/size/viewport_width=420
+window/size/viewport_height=720
+window/size/window_width_override=420
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"

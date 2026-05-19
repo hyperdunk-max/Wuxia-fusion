@@ -1,0 +1,16 @@
+id,display_name,description,system,rarity,base_damage,cooldown,aoe_radius,icon_color
+fire_basic,火球术,基础火系法术,0,0,8,1.5,0,#FF4422
+water_basic,水箭诀,基础水系法术,0,0,8,1.5,0,#4488FF
+wood_basic,木藤术,基础木系法术,0,0,8,1.5,0,#44BB44
+metal_basic,金锋诀,基础金系法术,0,0,8,1.5,0,#CCBB44
+earth_basic,土墙术,基础土系法术,0,0,8,1.5,0,#AA7744
+flame_burst,烈焰爆,进阶火系功法,0,1,15,2.5,0,#FF3311
+ice_shard,冰晶刺,剑诀入门,1,1,15,2.5,0,#88CCFF
+vine_whip,缚灵藤,木系缠绕之术,0,1,15,2.5,0,#33AA33
+gold_slash,金光斩,金系锋利剑招,1,1,15,2.5,0,#DDBB33
+stone_wall,石壁阵,土系防御阵法,4,1,15,2.5,0,#886633
+inferno,焚天烈焰,火系高阶功法,0,2,30,4.0,1,#FF2200
+blizzard,冰封万里,冰系高阶功法,1,2,30,4.0,1,#66AAFF
+thousand_vines,万木绞杀,毒系缠绕之术,3,2,30,4.0,1,#228822
+steel_storm,金轮风暴,金系群攻剑诀,1,2,30,4.0,0,#CC9922
+mountain_crush,泰山压顶,土系高阶功法,4,2,30,4.0,0,#775522

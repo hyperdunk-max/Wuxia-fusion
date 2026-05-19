@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dmsa2ccnurup1"
+
+[deps]
+
+files=["res://config/techniques.display.translation", "res://config/techniques.description.translation", "res://config/techniques.system.translation", "res://config/techniques.rarity.translation", "res://config/techniques.base.translation", "res://config/techniques.cooldown.translation", "res://config/techniques.aoe.translation", "res://config/techniques.icon.translation"]
+
+source_file="res://config/techniques.csv"
+dest_files=["res://config/techniques.display.translation", "res://config/techniques.description.translation", "res://config/techniques.system.translation", "res://config/techniques.rarity.translation", "res://config/techniques.base.translation", "res://config/techniques.cooldown.translation", "res://config/techniques.aoe.translation", "res://config/techniques.icon.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://b2phtnxvejdf3"
+
+[deps]
+
+files=["res://config/realms.display.translation", "res://config/realms.required.translation", "res://config/realms.tribulation.translation", "res://config/realms.unlock.translation", "res://config/realms.unlock.translation", "res://config/realms.skill.translation", "res://config/realms.board.translation", "res://config/realms.board.translation", "res://config/realms.fusion.translation"]
+
+source_file="res://config/realms.csv"
+dest_files=["res://config/realms.display.translation", "res://config/realms.required.translation", "res://config/realms.tribulation.translation", "res://config/realms.unlock.translation", "res://config/realms.unlock.translation", "res://config/realms.skill.translation", "res://config/realms.board.translation", "res://config/realms.board.translation", "res://config/realms.fusion.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
